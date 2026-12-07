@@ -18,3 +18,8 @@ class helloWorldApp {
         System.out.println("Kamusta Mundo!"); 
     }
 }
+
+
+// Note to self directory should be in Task Folder
+// then run the javac tasknumber\filename.java
+// then java task1.class
