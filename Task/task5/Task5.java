@@ -15,7 +15,7 @@ public class Task5 {
         int num3 = scan.nextInt();
 
         if(num1 == num2 && num1 == num3){
-            System.out.println("All nummbers are equal");
+            System.out.println("All numbers are equal");
         }else if(num1 >= num2 && num1 >= num3){
             System.out.println("Num 1 is the largest");
         }else if(num2 >= num1 && num2 >= num3){
