@@ -14,7 +14,9 @@ public class Task6 {
                 if(number == 237){
                     break;
                 }
-                System.out.print(number + ", ");
+                if (number % 2 == 0 ) {
+                    System.out.println(number);
+                }
             }
     }
 }
