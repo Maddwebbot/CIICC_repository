@@ -21,6 +21,9 @@ class Student {
         this.firstName = firstName;
         this.lastName = lastName;
     }
-    // Your code goes here
+    public void printFullName(){
+        String name = this.firstName + " " + this.lastName;
+        System.out.println(name);
+    }
 }
 
